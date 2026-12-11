@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">iShell Dynamic Island</string>
+    <string name="ishell_dynamic_island_label">iShell Dynamic Island</string>
+    <string name="ishell_dynamic_island_service_label">iShell Dynamic Island Service</string>
+    <string name="ishell_dynamic_island_service_description">Enables the iShell Dynamic Island accessibility overlay.</string>
+    <string name="ishell_notification_listener_label">iShell Notification Listener</string>
+</resources>
